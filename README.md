@@ -17,6 +17,10 @@ It also provides a **Smart Charging Recommendation** based on the predicted dema
 
 ---
 
+## 🚀 Live Demo
+
+👉 [EV Charging Demand Predictor · Streamlit](https://evision-sctuxv5qrg7bawo66k5w56.streamlit.app/)
+
 ## ✨ Features
 
 ### 🔹 Demand Prediction
